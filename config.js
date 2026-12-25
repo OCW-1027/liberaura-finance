@@ -1,6 +1,6 @@
 /* 회사별 설정 (데모). 사이트마다 다른 파일은 config.js와 data.js 둘뿐이고 나머지는 같은 파일을 씀 */
 var SITE={
-  key:'skydeskdemo', demo:true,
+  key:'liberaurademo', demo:true,
   fyBase:(function(){var d=new Date();return d.getFullYear()-(d.getMonth()>=5?0:1)-1;})(),   // 늘 「지난 회기 + 이번 회기」가 보이도록
   company:'벨라트레이딩 주식회사(가상)', short:'벨라트레이딩㈜', name:'벨라트레이딩', ja:'ベラトレーディング株式会社', jaShort:'ベラトレーディング',
   note:'가상 회사, 자본금1천만엔, 도쿄도, 소규모법인', bank:'하늘은행', broker:'새벽증권',
